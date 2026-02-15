@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "zdx-text-guard"
+version = "0.1.0"
+description = "Unicode and delimiter injection detection for Claude Code hooks"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+keywords = ["unicode", "security", "claude", "hooks"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+zdx-text-guard = "zdx_text_guard.cli:main"
